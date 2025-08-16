@@ -1,0 +1,22 @@
+.nav-section{
+    background-color: beige;
+}
+.navBar {
+
+    justify-content: space-between;
+    align-items: centre;
+
+}
+.navList ul{
+    display: flex;
+    list-style: none;
+    gap: 100px;
+
+}
+.navList ul li a{
+    text-decoration: none;
+    color: darkcyan;
+    /* font-weight: 500; */
+    /* background-color: grey; */
+    border-radius: 5px;
+}
